@@ -58,6 +58,7 @@ My journey started with a **game development workshop** — building a small pla
 
   <h4>Databases</h4>
   <img src="https://skillicons.dev/icons?i=mysql,mongo" height="55" alt="Databases: MySQL, MongoDB" />
+  <img src="./Assets/h2.svg" height="55" alt="H2 Database - Relational Database" />
 
   <h4>Tools / Platforms</h4>
   <img src="https://skillicons.dev/icons?i=figma,vercel,postman,git,github,windows" height="55" alt="Tools: Figma, Vercel, Postman, Git/GitHub, Windows" />
